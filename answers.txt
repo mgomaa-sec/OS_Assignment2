@@ -1,7 +1,6 @@
 CSE233 Operating Systems - Assignment 2
 Mahmoud Gomaa Mohamed 24100447
 
-
 1) Code examples from Lab 5
 ---------------------------
 
